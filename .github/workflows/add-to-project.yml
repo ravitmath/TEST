@@ -15,8 +15,5 @@ jobs:
     steps:
       - uses: actions/add-to-project@v1.0.2
         with:
-          # Replace with your project URL:
-          # https://github.com/users/ravitmath/projects/<PROJECT_NUMBER>
-          # or for an org: https://github.com/orgs/<ORG>/projects/<PROJECT_NUMBER>
-          project-url: https://github.com/users/ravitmath/projects/1
+          project-url: https://github.com/ravitmath/a-qatan-orech
           github-token: ${{ secrets.ADD_TO_PROJECT_PAT }}
