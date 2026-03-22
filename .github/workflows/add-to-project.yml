@@ -1,0 +1,22 @@
+name: Add to GitHub Project
+
+on:
+  issues:
+    types:
+      - opened
+  pull_request:
+    types:
+      - opened
+
+jobs:
+  add-to-project:
+    name: Add issue or PR to project
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/add-to-project@v1.0.2
+        with:
+          # Replace with your project URL:
+          # https://github.com/users/ravitmath/projects/<PROJECT_NUMBER>
+          # or for an org: https://github.com/orgs/<ORG>/projects/<PROJECT_NUMBER>
+          project-url: https://github.com/users/ravitmath/projects/1
+          github-token: ${{ secrets.ADD_TO_PROJECT_PAT }}
